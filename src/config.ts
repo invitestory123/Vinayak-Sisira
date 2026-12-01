@@ -37,6 +37,7 @@ export const invite = {
 
   // ── Music ───────────────────────────────────────────────
   songTitle: "Kanaa Kaangiren",
+  youtubeVideoId: "UtbxruJ2r1w",
   songUrl: "./assets/song.mp3",
 
   // ── Event (IST, +05:30) ─────────────────────────────────
